@@ -1,0 +1,13 @@
+{
+  "version": "0.3.19",
+  "android": {
+    "file": "merlin-0.3.19.apk",
+    "sha256": "4e443fc32fba9b63f84df3ccc101fadbff4dd132a7765281e7589f456a7da521",
+    "size": 11593640
+  },
+  "windows": {
+    "file": "Merlin-0.3.19.msi",
+    "sha256": "6213bc2f54499e836fef2178cabf101ec4a36e7cee76e4be5e23664827eef6cc",
+    "size": 65741264
+  }
+}
