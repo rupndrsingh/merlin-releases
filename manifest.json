@@ -1,0 +1,13 @@
+{
+  "version": "0.3.22",
+  "android": {
+    "file": "merlin-0.3.22.apk",
+    "sha256": "a6befc9fb3557dc4bad07045c93d1ee98e368b5678b041bcd4e51e16de0dd3aa",
+    "size": 11642824
+  },
+  "windows": {
+    "file": "Merlin-0.3.22.msi",
+    "sha256": "41d96562505e1cb8998e7fddce8aad38da3466c074fb27149c04e6381d19c90a",
+    "size": 64709120
+  }
+}
